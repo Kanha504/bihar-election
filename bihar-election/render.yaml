@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: bihar-election
+    env: node
+    buildCommand: npm install
+    startCommand: node server.js
+    plan: free
+    region: oregon
